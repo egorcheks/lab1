@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <title>Панель администратора</title>
-    <link rel="stylesheet" href="{{ asset('css/style.css') }}">
+    @vite(['resources/css/style.css'])
     <style>
         table { width: 100%; border-collapse: collapse; margin-bottom: 30px; }
         th, td { border: 1px solid #ccc; padding: 10px; text-align: left; }

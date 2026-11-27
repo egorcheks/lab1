@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <title>Панель журналиста</title>
-    <link rel="stylesheet" href="{{ asset('css/style.css') }}">
+    @vite(['resources/css/style.css'])
 </head>
 <body>
     <x-header />
